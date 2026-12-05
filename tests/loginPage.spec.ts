@@ -22,7 +22,7 @@ test("Forgot Password Link Exist Test", async ({loginPage})=>
   
 })
 
-test("User Doing Actual Login Test", async ({loginPage,homePage})=>
+test("User Doing Actual Login Test @sanity", async ({loginPage,homePage})=>
 {
     await loginPage.doLogin(process.env.USER_NAME!, process.env.PASSWORD!);
 
