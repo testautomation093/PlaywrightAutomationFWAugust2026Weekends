@@ -1,0 +1,72 @@
+[
+  {
+    id: 8728612,
+    name: 'Nishant Automation',
+    email: 'nltech1796438293408@gmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8728608,
+    name: 'Nishant Automation',
+    email: 'nltech1796437246510@gmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8728604,
+    name: 'Nishant Automation',
+    email: 'nltech1796436448439@gmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8728602,
+    name: 'Nishant Automation',
+    email: 'nltech1796436319754@gmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8728600,
+    name: 'Nishant Automation',
+    email: 'nltech1796435766460@gmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8727229,
+    name: 'ashok',
+    email: 'ashok@yahoo.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8724251,
+    name: 'Dhruv Reddy',
+    email: 'dhruv_reddy_80561@reddy.example',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8724249,
+    name: 'Ravi Patel',
+    email: 'ravi_patel_42940@mehta.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8724247,
+    name: 'Vihaan Pillai',
+    email: 'vihaan_pillai_55099@sharma.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8724246,
+    name: 'Priya Verma',
+    email: 'priya_verma_5497@singh.example',
+    gender: 'female',
+    status: 'active'
+  }
+]

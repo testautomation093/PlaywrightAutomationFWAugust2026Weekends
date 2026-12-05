@@ -1,0 +1,7 @@
+{
+  id: 8728613,
+  name: 'Nishant Automation Trainings',
+  email: 'nltech1796438394532@gmail.com',
+  gender: 'male',
+  status: 'inactive'
+}

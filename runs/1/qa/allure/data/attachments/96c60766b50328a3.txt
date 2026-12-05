@@ -1,0 +1,10 @@
+*************************
+{
+  id: 8728614,
+  name: 'Nishant Automation',
+  email: 'nltech1796438433998@gmail.com',
+  gender: 'male',
+  status: 'active'
+}
+Status Code is : 201
+Status Message is : Created
