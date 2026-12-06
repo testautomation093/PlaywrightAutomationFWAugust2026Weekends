@@ -1,0 +1,8 @@
+{
+  id: 8729127,
+  name: 'Nishant Goel',
+  email: 'nltech1796525854205@gmail.com',
+  gender: 'male',
+  status: 'active'
+}
+The User id is : 8729127
