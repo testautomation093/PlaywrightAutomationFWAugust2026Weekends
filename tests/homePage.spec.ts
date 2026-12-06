@@ -7,7 +7,7 @@ test.beforeEach(async ({loginPage})=>
 
 })
 
-test("Home Page Title Test", async ({homePage})=>
+test("Home Page Title Test @sanity", async ({homePage})=>
 {
     let homePageTitle=await homePage.getHomePageTitle();
     expect(homePageTitle).toBe("My Account");
